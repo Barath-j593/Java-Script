@@ -1,0 +1,12 @@
+{
+  "name": "java-script-course",
+  "version": "1.0.0",
+  "description": "React js course",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "barath",
+  "license": "ISC"
+}

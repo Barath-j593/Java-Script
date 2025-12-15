@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center;">Form Validator</h1>
+        <form action="" class="form" onsubmit="validate(event)">
+            <div class="form-control">
+                <label for="username">Username</label>
+                <input  type="text" id="username" placeholder="Enter username">
+                <span class="error1">*Username is required</span>
+            </div>
+            <div class="form-control">
+                <label for="email">Email</label>
+                <input  type="text" id="email" placeholder="Enter email">
+                <span class="error2">*Invalid email address</span>
+            </div>
+            <div class="form-control">
+                <label for="password">Password</label>
+                <input  type="password" id="password" placeholder="Enter password">
+                <span class="error3">*Invalid password</span>
+            </div>
+            <div class="form-control">
+                <label for="password2">Confirm Password</label>
+                <input  type="password" id="password2" placeholder="Enter password again">
+                <span class="error4">*Passwords do not match</span>
+            </div>
+            <div class="form-control">
+            <button type="submit" >Submit</button>
+           </div>
+        </form>
+    </div>
+
+
+
+
+    <script src="index.js"></script>
+    
+</body>
+</html>
